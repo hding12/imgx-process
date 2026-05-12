@@ -1,0 +1,12 @@
+[project]
+name = "imgx-process"
+version = "0.1.0"
+description = "Image structure processing CLI — region detection, region filling, composite splitting"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+imgx-process = "imgx_process.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

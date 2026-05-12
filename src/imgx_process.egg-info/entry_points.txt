@@ -1,0 +1,2 @@
+[console_scripts]
+imgx-process = imgx_process.cli:main
